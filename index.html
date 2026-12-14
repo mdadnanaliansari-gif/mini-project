@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Canteen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2>🍔 Smart Canteen</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#track">Track Order</a>
+        </nav>
+        <button onclick="showCart()">Cart 🛒 (<span id="count">0</span>)</button>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <h1>Welcome to Smart Canteen</h1>
+        <h2>Skip the Queue, Enjoy Your Food!</h2>
+        <p>Order your favourite food online and collect it using your token.</p>
+        <a href="#menu" class="btn">Order Now</a>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <h1>Our Food Menu</h1>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <h2>🍔</h2>
+                <h3>Veg Burger</h3>
+                <p>Price: ₹50</p>
+                <button onclick="addToCart('Veg Burger',50)">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <h2>🍕</h2>
+                <h3>Pizza</h3>
+                <p>Price: ₹100</p>
+                <button onclick="addToCart('Pizza',100)">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <h2>🍟</h2>
+                <h3>French Fries</h3>
+                <p>Price: ₹40</p>
+                <button onclick="addToCart('French Fries',40)">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <h2>🥪</h2>
+                <h3>Sandwich</h3>
+                <p>Price: ₹60</p>
+                <button onclick="addToCart('Sandwich',60)">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <h2>🍜</h2>
+                <h3>Chowmein</h3>
+                <p>Price: ₹70</p>
+                <button onclick="addToCart('Chowmein',70)">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <h2>🥤</h2>
+                <h3>Cold Coffee</h3>
+                <p>Price: ₹50</p>
+                <button onclick="addToCart('Cold Coffee',50)">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart" id="cart">
+        <h1>My Cart 🛒</h1>
+
+        <div id="cartItems"></div>
+
+        <h2>Total: ₹<span id="total">0</span></h2>
+
+        <button onclick="placeOrder()" class="btn">
+            Place Order
+        </button>
+    </section>
+
+    <!-- Order Tracking -->
+    <section class="track" id="track">
+        <h1>Track Your Order</h1>
+
+        <input type="text" id="tokenInput"
+        placeholder="Enter Your Token Number">
+
+        <button onclick="trackOrder()">Track Order</button>
+
+        <h3 id="status"></h3>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h1>About Smart Canteen</h1>
+        <p>
+            Smart Canteen is an online food pre-ordering system
+            designed for college students.
+
+            Students can order food online, generate tokens
+            and collect their food without standing in long queues.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Smart Canteen | College Mini Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
